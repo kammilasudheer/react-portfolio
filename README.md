@@ -90,7 +90,7 @@ Add your deployed link here
 ## Author
 
 Sudheer  
-GitHub: https://github.com/your-username  
+GitHub: https://github.com/kammilasudheer
 LinkedIn: Add your LinkedIn link
 
 ## Conclusion
