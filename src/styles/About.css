@@ -1,0 +1,111 @@
+.about-page {
+  padding: 50px 80px;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+/* HEADER */
+.about-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-header h1 {
+  font-size: 40px;
+  color: #38bdf8;
+}
+
+.about-header p {
+  color: #94a3b8;
+}
+
+/* MAIN */
+.about-main {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+/* IMAGE */
+.about-img img {
+  width: 280px;
+  border-radius: 15px;
+  border: 3px solid #38bdf8;
+}
+
+/* CONTENT */
+.about-content h2 {
+  margin-bottom: 10px;
+}
+
+.about-content h3 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+.about-content p {
+  margin-bottom: 15px;
+  color: #94a3b8;
+}
+
+.about-content button {
+  padding: 10px 20px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* SECTION */
+.about-section {
+  margin-bottom: 50px;
+}
+
+.about-section h2 {
+  margin-bottom: 15px;
+  color: #38bdf8;
+}
+
+/* STRENGTHS */
+.strengths-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.strength-card {
+  background: #1e293b;
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.strength-card:hover {
+  transform: translateY(-5px);
+  background: #334155;
+}
+
+/* INFO */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .about-page {
+    padding: 20px;
+  }
+
+  .about-main {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.projects-page {
+  min-height: 100vh;
+}
