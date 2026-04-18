@@ -33,9 +33,6 @@ The website includes the following sections:
 ## Installation and Setup
 
 Clone the repository:
-
-git clone https://github.com/your-username/react-portfolio.git
-
 Navigate to the project folder:
 
 cd react-portfolio
